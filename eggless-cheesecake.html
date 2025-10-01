@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Eggless Cheesecake | Blissful Bakes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: #fffaf7;
+      margin: 0;
+      padding: 0;
+      color: #444;
+    }
+
+    .back-btn {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      background-color: #ffb6c1; /* pastel pink */
+      color: #fff;
+      font-weight: 600;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    .back-btn:hover {
+      background-color: #ff99aa;
+      transform: scale(1.05);
+    }
+
+    .recipe-container {
+      max-width: 700px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .recipe-container img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    .recipe-container h1 {
+      font-family: 'Pacifico', cursive;
+      color: #d26b6b;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .recipe-container p.description {
+      font-size: 17px;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    .ingredients, .steps {
+      text-align: left;
+      margin: 20px 0;
+    }
+
+    .ingredients h2, .steps h2 {
+      font-size: 22px;
+      color: #d26b6b;
+      margin-bottom: 10px;
+    }
+
+    .ingredients ul, .steps ol {
+      margin: 0;
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Back Button -->
+  <button class="back-btn" onclick="goBack()">
+    <i class="fa-solid fa-arrow-left"></i> Back
+  </button>
+  
+  <!-- Recipe Content -->
+  <div class="recipe-container">
+    <img src="https://i.ibb.co/35F12FL9/cheese.jpg" alt="Eggless Cheesecake">
+
+    <h1>Eggless Cheesecake</h1>
+    <p class="description">
+      A creamy, smooth, and delicious cheesecake made without eggs 🍰.  
+      Perfect for celebrations, dinner parties, or a sweet indulgence anytime!
+    </p>
+
+    <div class="ingredients">
+      <h2>📝 Ingredients</h2>
+      <ul>
+        <li>200 g digestive biscuits (crushed)</li>
+        <li>80 g unsalted butter (melted)</li>
+        <li>2 cups cream cheese (softened)</li>
+        <li>1 cup thick yogurt (hung curd)</li>
+        <li>¾ cup sugar</li>
+        <li>1 tsp vanilla extract</li>
+        <li>1 tbsp cornstarch</li>
+        <li>½ cup fresh cream</li>
+        <li>Fresh fruits or fruit compote for topping</li>
+      </ul>
+    </div>
+
+    <div class="steps">
+      <h2>👩‍🍳 Directions</h2>
+      <ol>
+        <li>Crush biscuits and mix with melted butter. Press into the base of a springform pan. Chill for 15 minutes.</li>
+        <li>In a bowl, beat cream cheese, hung curd, sugar, and vanilla until smooth.</li>
+        <li>Add cornstarch and fresh cream. Mix well to form a creamy batter.</li>
+        <li>Pour over the chilled biscuit base and smooth the top.</li>
+        <li>Bake in a preheated oven at 160°C (320°F) for 40–45 minutes until set.</li>
+        <li>Cool completely, then refrigerate for at least 4–6 hours.</li>
+        <li>Top with fresh fruits or fruit compote before serving.</li>
+      </ol>
+    </div>
+  </div>
+
+  <script>
+    function goBack() {
+      if (document.referrer) {
+        history.back();
+      } else {
+        window.location.href = "index.html";
+      }
+    }
+  </script>
+</body>
+</html>

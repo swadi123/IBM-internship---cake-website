@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Black Forest Cake | Blissful Bakes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: #fffaf7;
+      margin: 0;
+      padding: 0;
+      color: #444;
+    }
+
+    .back-btn {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      background-color: #6b4f4f; /* chocolate tone */
+      color: #fff;
+      font-weight: 600;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    .back-btn:hover {
+      background-color: #4e3434;
+      transform: scale(1.05);
+    }
+
+    .recipe-container {
+      max-width: 700px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .recipe-container img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    .recipe-container h1 {
+      font-family: 'Pacifico', cursive;
+      color: #4e3434;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .recipe-container p.description {
+      font-size: 17px;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    .ingredients, .steps {
+      text-align: left;
+      margin: 20px 0;
+    }
+
+    .ingredients h2, .steps h2 {
+      font-size: 22px;
+      color: #4e3434;
+      margin-bottom: 10px;
+    }
+
+    .ingredients ul, .steps ol {
+      margin: 0;
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Back Button -->
+  <button class="back-btn" onclick="goBack()">
+    <i class="fa-solid fa-arrow-left"></i> Back
+  </button>
+  
+  <!-- Recipe Content -->
+  <div class="recipe-container">
+    <img src="https://i.ibb.co/7JvqSYGY/black-forest.jpg" alt="Black Forest Cake">
+
+    <h1>Black Forest Cake</h1>
+    <p class="description">
+      A rich German classic 🎂 — moist chocolate sponge layers with whipped cream, cherries, and chocolate shavings.  
+      Made with eggs for extra fluffiness and structure.
+    </p>
+
+    <div class="ingredients">
+      <h2>📝 Ingredients</h2>
+      <ul>
+        <li>1 ¾ cups all-purpose flour</li>
+        <li>¾ cup cocoa powder (unsweetened)</li>
+        <li>2 tsp baking powder</li>
+        <li>½ tsp baking soda</li>
+        <li>½ tsp salt</li>
+        <li>1 ½ cups sugar</li>
+        <li>½ cup vegetable oil</li>
+        <li>4 large eggs (room temperature)</li>
+        <li>1 cup milk</li>
+        <li>1 tsp vanilla extract</li>
+        <li>1 can (425g) pitted cherries (with syrup)</li>
+        <li>2 tbsp cherry liqueur (optional)</li>
+        <li>2 cups whipped cream (stabilized)</li>
+        <li>½ cup grated dark chocolate (for garnish)</li>
+      </ul>
+    </div>
+
+    <div class="steps">
+      <h2>👩‍🍳 Directions</h2>
+      <ol>
+        <li>Preheat oven to 175°C (350°F). Grease and line two 8-inch round cake pans.</li>
+        <li>In a bowl, sift together flour, cocoa powder, baking powder, baking soda, and salt.</li>
+        <li>In another bowl, beat eggs and sugar until pale and fluffy. Add oil, milk, and vanilla; mix well.</li>
+        <li>Fold in the dry ingredients until smooth (don’t overmix).</li>
+        <li>Divide batter into pans and bake 30–35 minutes, or until a toothpick comes out clean.</li>
+        <li>Cool cakes completely, then slice each into 2 layers (for 4 thin layers).</li>
+        <li>Drain cherries, reserving syrup. Brush cake layers with cherry syrup (mix with liqueur if using).</li>
+        <li>Layer with whipped cream and cherries. Repeat with remaining layers.</li>
+        <li>Frost outside with whipped cream, garnish with chocolate shavings and extra cherries.</li>
+      </ol>
+    </div>
+  </div>
+
+  <script>
+    function goBack() {
+      if (document.referrer) {
+        history.back();
+      } else {
+        window.location.href = "index.html";
+      }
+    }
+  </script>
+</body>
+</html>

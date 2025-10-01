@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Red Velvet Cake | Blissful Bakes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: #fffaf7;
+      margin: 0;
+      padding: 0;
+      color: #444;
+    }
+
+    .back-btn {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      background-color: #ffb6c1; /* pastel pink */
+      color: #fff;
+      font-weight: 600;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    .back-btn:hover {
+      background-color: #ff99aa;
+      transform: scale(1.05);
+    }
+
+    .recipe-container {
+      max-width: 700px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .recipe-container img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    .recipe-container h1 {
+      font-family: 'Pacifico', cursive;
+      color: #d26b6b;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .recipe-container p.description {
+      font-size: 17px;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    .ingredients, .steps {
+      text-align: left;
+      margin: 20px 0;
+    }
+
+    .ingredients h2, .steps h2 {
+      font-size: 22px;
+      color: #d26b6b;
+      margin-bottom: 10px;
+    }
+
+    .ingredients ul, .steps ol {
+      margin: 0;
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Back Button -->
+  <button class="back-btn" onclick="goBack()">
+    <i class="fa-solid fa-arrow-left"></i> Back
+  </button>
+  
+  <!-- Recipe Content -->
+  <div class="recipe-container">
+    <img src="https://i.ibb.co/MkjskhGM/red-velvet.jpg" alt="Red Velvet Cake">
+
+    <h1>Red Velvet Cake</h1>
+    <p class="description">
+      A soft, moist, and luxurious cake with a hint of cocoa and a stunning red color ❤️.  
+      Perfectly paired with creamy cream cheese frosting.
+    </p>
+
+    <div class="ingredients">
+      <h2>📝 Ingredients</h2>
+      <ul>
+        <li>2 ½ cups all-purpose flour</li>
+        <li>2 tbsp cocoa powder (unsweetened)</li>
+        <li>1 tsp baking powder</li>
+        <li>½ tsp baking soda</li>
+        <li>½ tsp salt</li>
+        <li>1 cup unsalted butter (softened)</li>
+        <li>1 ½ cups sugar</li>
+        <li>2 large eggs (room temperature)</li>
+        <li>1 cup buttermilk</li>
+        <li>2 tbsp red food coloring</li>
+        <li>1 tsp vanilla extract</li>
+        <li>1 tsp white vinegar</li>
+        <li><strong>For Cream Cheese Frosting:</strong></li>
+        <li>200 g cream cheese (softened)</li>
+        <li>½ cup unsalted butter</li>
+        <li>2 cups powdered sugar</li>
+        <li>1 tsp vanilla extract</li>
+      </ul>
+    </div>
+
+    <div class="steps">
+      <h2>👩‍🍳 Directions</h2>
+      <ol>
+        <li>Preheat oven to 175°C (350°F). Grease and line two 8-inch cake pans.</li>
+        <li>Sift together flour, cocoa, baking powder, baking soda, and salt. Set aside.</li>
+        <li>In a large bowl, cream butter and sugar until light and fluffy.</li>
+        <li>Beat in eggs one at a time, then mix in vanilla and red food coloring.</li>
+        <li>Alternately add dry ingredients and buttermilk to the mixture, beginning and ending with flour.</li>
+        <li>Stir in vinegar. Mix gently until smooth.</li>
+        <li>Divide batter evenly into pans and bake for 25–30 minutes, or until a toothpick comes out clean.</li>
+        <li>Cool cakes completely before frosting.</li>
+        <li>For frosting: Beat cream cheese and butter until smooth. Add powdered sugar and vanilla, whip until fluffy.</li>
+        <li>Layer cakes with frosting and cover the outside for a perfect finish.</li>
+      </ol>
+    </div>
+  </div>
+
+  <script>
+    function goBack() {
+      if (document.referrer) {
+        history.back();
+      } else {
+        window.location.href = "index.html";
+      }
+    }
+  </script>
+</body>
+</html>
